@@ -53,7 +53,7 @@ export async function GET(
         source: row.source,
         hero_image: row.hero_image ?? null,
       },
-    });
+    }, { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=600" } });
   } catch (e) {
     console.error("[blog/public/slug] Error:", e);
     return NextResponse.json(

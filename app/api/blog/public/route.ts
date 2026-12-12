@@ -35,7 +35,10 @@ export async function GET() {
       hero_image: row.hero_image ?? null,
     }));
 
-    return NextResponse.json({ posts });
+    return NextResponse.json(
+      { posts },
+      { headers: { "Cache-Control": "public, s-maxage=60, stale-while-revalidate=600" } }
+    );
   } catch (e) {
     console.error("[blog/public] Error:", e);
     return NextResponse.json(

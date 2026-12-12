@@ -24,6 +24,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+/** Shell statisch: pagina wordt bij eerste bezoek gebouwd en daarna uit de cache geserveerd (data laadt client-side). */
+export function generateStaticParams() {
+  return [];
+}
+
 export default async function BlogPostLayout({ children, params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);

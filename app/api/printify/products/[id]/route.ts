@@ -16,7 +16,9 @@ export async function GET(_request: NextRequest, { params }: RouteParams) {
     if (!product) {
       return NextResponse.json({ error: "Product not found" }, { status: 404 });
     }
-    return NextResponse.json(product);
+    return NextResponse.json(product, {
+      headers: { "Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400" },
+    });
   } catch (err) {
     const message = err instanceof Error ? err.message : "Unknown error";
     console.error("[printify/products/[id]] GET error:", message);

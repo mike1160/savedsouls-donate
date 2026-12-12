@@ -6,7 +6,10 @@ export const dynamic = "force-dynamic";
 export async function GET() {
   try {
     const { dogs, cats } = await fetchSponsorAnimalsFromApi();
-    return NextResponse.json({ dogs, cats });
+    return NextResponse.json(
+      { dogs, cats },
+      { headers: { "Cache-Control": "public, s-maxage=600, stale-while-revalidate=3600" } }
+    );
   } catch (e) {
     console.error("Sponsor animals API error:", e);
     return NextResponse.json(

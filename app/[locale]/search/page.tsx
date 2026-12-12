@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
-import { useSearchParams } from "next/navigation";
+import { useClientSearchParams } from "@/hooks/useClientSearchParams";
 import { SEARCH_INDEX, type SearchPage } from "@/lib/search-index";
 import { ChevronRight } from "lucide-react";
 import SiteHeader from "../../components/SiteHeader";
@@ -29,7 +29,7 @@ export default function SearchPage() {
   const t = useTranslations("common");
   const locale = useLocale();
   const router = useRouter();
-  const searchParams = useSearchParams();
+  const searchParams = useClientSearchParams();
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
 

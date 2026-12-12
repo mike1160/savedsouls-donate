@@ -4,7 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
-import { headers } from "next/headers";
+import RootDocument from "@/app/RootDocument";
 import { Noto_Sans_JP, Noto_Sans_KR, Noto_Sans_SC, Noto_Sans_TC } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import ImpactTicker from "@/app/components/ImpactTicker";
@@ -54,19 +54,8 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-const LOCALE_PREFIX = /^\/(nl|en|pt-BR|de-CH|de|es|th|ru|fr|pl|sv|cs|ko|ja|da|no|zh-TW|it|zh|ms|vi)(\/|$)/;
-function stripLeadingLocales(path: string): string {
-  let p = path || "/";
-  while (LOCALE_PREFIX.test(p)) {
-    p = p.replace(LOCALE_PREFIX, "$2") || "/";
-  }
-  return p || "/";
-}
-
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
-  const headersList = await headers();
-  const pathWithoutLocale = stripLeadingLocales(headersList.get("x-path-without-locale") ?? "/");
   const t = await getTranslations({ locale, namespace: "seo" });
   const title = t("title");
   const description = t("description");
@@ -74,33 +63,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    alternates: {
-      canonical: `${BASE_URL}/${locale}${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-      languages: {
-        nl: `${BASE_URL}/nl${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        en: `${BASE_URL}/en${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        es: `${BASE_URL}/es${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        ru: `${BASE_URL}/ru${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        th: `${BASE_URL}/th${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        de: `${BASE_URL}/de${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        "de-CH": `${BASE_URL}/de-CH${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        fr: `${BASE_URL}/fr${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        pl: `${BASE_URL}/pl${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        sv: `${BASE_URL}/sv${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        cs: `${BASE_URL}/cs${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        ko: `${BASE_URL}/ko${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        ja: `${BASE_URL}/ja${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        da: `${BASE_URL}/da${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        no: `${BASE_URL}/no${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        "zh-TW": `${BASE_URL}/zh-TW${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        it: `${BASE_URL}/it${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        "pt-BR": `${BASE_URL}/pt-BR${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        zh: `${BASE_URL}/zh${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        ms: `${BASE_URL}/ms${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        vi: `${BASE_URL}/vi${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-        "x-default": `${BASE_URL}/en${pathWithoutLocale === "/" ? "" : pathWithoutLocale}`,
-      },
-    },
+    // canonical + hreflang: als HTTP Link-header via next.config.ts (pad-afhankelijk, zonder headers())
     openGraph: {
       title,
       description,
@@ -179,6 +142,7 @@ export default async function LocaleLayout({ children, params }: Props) {
             : undefined;
 
   return (
+    <RootDocument locale={locale}>
     <NextIntlClientProvider key={locale} locale={locale} messages={messages}>
       <HtmlLangSync />
       <div className={localeFontClass}>
@@ -196,5 +160,6 @@ export default async function LocaleLayout({ children, params }: Props) {
       <ThemeRoot />
       </div>
     </NextIntlClientProvider>
+    </RootDocument>
   );
 }

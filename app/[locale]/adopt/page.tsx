@@ -2,7 +2,7 @@
 
 import { Link } from "@/i18n/navigation";
 import { useTranslations, useLocale } from "next-intl";
-import { useSearchParams } from "next/navigation";
+import { useClientSearchParams } from "@/hooks/useClientSearchParams";
 import { useState, useMemo, useEffect, useRef } from "react";
 import Footer from "../../components/Footer";
 import SiteHeader from "../../components/SiteHeader";
@@ -154,7 +154,7 @@ export default function AdoptPage() {
   const t = useTranslations("adoptPage");
   const tHome = useTranslations("home");
   const locale = useLocale();
-  const searchParams = useSearchParams();
+  const searchParams = useClientSearchParams();
   const typeParam = searchParams.get("type");
   const initialType = typeParam === "dog" || typeParam === "cat" ? typeParam : "all";
   const [nameQuery, setNameQuery] = useState<string>("");

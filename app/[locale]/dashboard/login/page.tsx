@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { useSearchParams } from "next/navigation";
+import { useClientSearchParams } from "@/hooks/useClientSearchParams";
 import { useTranslations, useLocale } from "next-intl";
 import { Link, useRouter } from "@/i18n/navigation";
 import Footer from "@/app/components/Footer";
@@ -23,7 +23,7 @@ export default function DashboardLoginPage() {
   const t = useTranslations("dashboard");
   const locale = useLocale();
   const router = useRouter();
-  const searchParams = useSearchParams();
+  const searchParams = useClientSearchParams();
   const [selectedRole, setSelectedRole] = useState<PortalRole | null>(null);
   const [isRegister, setIsRegister] = useState(false);
   const [isForgotPassword, setIsForgotPassword] = useState(false);

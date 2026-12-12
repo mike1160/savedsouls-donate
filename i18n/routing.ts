@@ -9,4 +9,6 @@ export const routing = defineRouting({
   ],
   defaultLocale: "nl",
   localePrefix: "always",
+  // canonical + hreflang komen als Link-header uit next.config.ts (met vaste www-host en canonical)
+  alternateLinks: false,
 });

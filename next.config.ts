@@ -4,6 +4,19 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./i18n/request.ts");
 
+
+// canonical + hreflang als HTTP Link-header (Google ondersteunt dit), zodat de layouts geen headers() nodig hebben
+// en de publieke pagina's statisch uit de cache komen.
+const SITE = "https://www.savedsouls-foundation.org";
+const HREFLANG_LOCALES = ["nl", "en", "es", "ru", "th", "de", "de-CH", "fr", "pl", "sv", "cs", "ko", "ja", "da", "no", "zh-TW", "it", "pt-BR", "zh", "ms", "vi"];
+const LOCALE_RE = "nl|en|pt-BR|de-CH|de|es|th|ru|fr|pl|sv|cs|ko|ja|da|no|zh-TW|it|zh|ms|vi";
+function seoLinkHeader(rest: string) {
+  const parts = [`<${SITE}/:locale${rest}>; rel="canonical"`];
+  for (const l of HREFLANG_LOCALES) parts.push(`<${SITE}/${l}${rest}>; rel="alternate"; hreflang="${l}"`);
+  parts.push(`<${SITE}/en${rest}>; rel="alternate"; hreflang="x-default"`);
+  return parts.join(", ");
+}
+
 const nextConfig: NextConfig = {
   turbopack: {
     root: path.resolve(process.cwd()),
@@ -36,6 +49,8 @@ const nextConfig: NextConfig = {
   // Cache voor build-bestanden (hashes in naam → veilig lang cachen, geen stale content)
   async headers() {
     return [
+      { source: `/:locale(${LOCALE_RE})`, headers: [{ key: "Link", value: seoLinkHeader("") }] },
+      { source: `/:locale(${LOCALE_RE})/:path+`, headers: [{ key: "Link", value: seoLinkHeader("/:path+") }] },
       {
         source: "/_next/static/:path*",
         headers: [

@@ -85,7 +85,7 @@ export default function DonationLoop({
           >
             <div
               className="absolute right-0 top-1/2 -translate-y-1/2 w-3 h-3 rounded-full border-2 border-white"
-              style={{ backgroundColor: "#7B1010", transform: "translate(50%, -50%)" }}
+              style={{ backgroundColor: "#7B1010", transform: "translateX(50%)" }}
             />
           </div>
         </div>

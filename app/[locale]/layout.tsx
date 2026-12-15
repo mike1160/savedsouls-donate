@@ -10,6 +10,7 @@ import { routing } from "@/i18n/routing";
 import ImpactTicker from "@/app/components/ImpactTicker";
 import ThemeRoot from "@/app/components/ThemeRoot";
 import ExitIntentPopup from "@/app/components/ExitIntentPopup";
+import HolidayPopup from "@/app/components/HolidayPopup";
 import CookieConsent from "@/app/components/CookieConsent";
 import AuthErrorRedirect from "./AuthErrorRedirect";
 import HtmlLangSync from "@/app/components/HtmlLangSync";
@@ -156,6 +157,7 @@ export default async function LocaleLayout({ children, params }: Props) {
       <ImpactTicker />
       {children}
       <ExitIntentPopup />
+      <HolidayPopup />
       <CookieConsent />
       <ThemeRoot />
       </div>

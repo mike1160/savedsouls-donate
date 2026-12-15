@@ -1,0 +1,79 @@
+{
+  "cta": "Donér nu",
+  "close": "Luk",
+  "challenge": "Vil du gøre en forskel i dag?",
+  "holidays": {
+    "newyear": {
+      "title": "Godt nytår!",
+      "body": "Nyt år, nye chancer. For vores reddede hunde og katte begynder den chance med dig."
+    },
+    "epiphany": {
+      "title": "Glædelig helligtrekonger!",
+      "body": "Tre konger kom med gaver. Giver du en i dag til et dyr, der intet har?"
+    },
+    "easter": {
+      "title": "God påske!",
+      "body": "Påsken er nyt liv. Giv en reddet hund eller kat chancen for at begynde forfra."
+    },
+    "ascension": {
+      "title": "Glædelig Kristi himmelfartsdag!",
+      "body": "Kig op et øjeblik i dag, og hjælp så et dyr, der ikke kan rejse sig alene."
+    },
+    "pentecost": {
+      "title": "Glædelig pinse!",
+      "body": "Pinsen samler mennesker. Sammen giver vi vores dyr et trygt hjem."
+    },
+    "allsaints": {
+      "title": "Allehelgensdag",
+      "body": "Vi mindes dem, vi savner, også vores trofaste firbenede venner. Ær deres kærlighed, og hjælp et dyr, der stadig venter."
+    },
+    "halloween": {
+      "title": "Glædelig halloween!",
+      "body": "Spøgelser er ikke uhyggelige. Det er livet på gaden. Vil du jage et hjemløst dyrs frygt væk?"
+    },
+    "sinterklaas": {
+      "title": "Glædelig Sankt Nikolaus-dag!",
+      "body": "Stil en sko frem til et dyr uden hjem. Hvad lægger du i den?"
+    },
+    "christmas": {
+      "title": "Glædelig jul!",
+      "body": "Ingen bør være alene i julen, heller ikke en gadehund. Giv varme, mad og omsorg."
+    },
+    "makha": {
+      "title": "Velsignet Makha Bucha",
+      "body": "En dag med gode gerninger og medfølelse. Del din venlighed med et dyr i nød."
+    },
+    "songkran": {
+      "title": "Glædelig Songkran!",
+      "body": "Det thailandske nytår skyller det gamle væk. Giv et reddet dyr en frisk start."
+    },
+    "visakha": {
+      "title": "Velsignet Vesak",
+      "body": "Medfølelse med alt levende er kernen i Vesak. Lad et dyr mærke den i dag."
+    },
+    "asalha": {
+      "title": "Velsignet Asalha Bucha",
+      "body": "Enhver god vej begynder med ét skridt. Tag det i dag for et dyr, der ikke kan gå."
+    },
+    "okphansa": {
+      "title": "Velsignet Ok Phansa",
+      "body": "Regntiden slutter, og lyset vender tilbage. Bring også lys ind i et dyrs liv."
+    },
+    "loykrathong": {
+      "title": "Glædelig Loy Krathong!",
+      "body": "Lad bekymringerne flyde væk, og ønsk dig noget. Opfyld et reddet dyrs ønske i dag."
+    },
+    "islamicnewyear": {
+      "title": "Godt islamisk nytår",
+      "body": "Et nyt år begynder med en god gerning. Vis barmhjertighed mod et dyr, der har brug for dig."
+    },
+    "mawlid": {
+      "title": "Velsignet Mawlid",
+      "body": "Barmhjertighed gælder alt levende. Del den i dag med et dyr i nød."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "En fest for taknemmelighed og gavmildhed. Del din glæde med et dyr, der intet har."
+    }
+  }
+}

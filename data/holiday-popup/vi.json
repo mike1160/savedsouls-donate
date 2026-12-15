@@ -1,0 +1,79 @@
+{
+  "cta": "Quyên góp ngay",
+  "close": "Đóng",
+  "challenge": "Hôm nay bạn sẽ tạo nên sự khác biệt chứ?",
+  "holidays": {
+    "newyear": {
+      "title": "Chúc mừng năm mới!",
+      "body": "Năm mới, cơ hội mới. Với những chú chó mèo được cứu, cơ hội ấy bắt đầu từ bạn."
+    },
+    "epiphany": {
+      "title": "Mừng Lễ Hiển Linh!",
+      "body": "Ba vua đã mang quà đến. Hôm nay bạn sẽ tặng một món quà cho con vật không có gì chứ?"
+    },
+    "easter": {
+      "title": "Chúc mừng Lễ Phục Sinh!",
+      "body": "Phục Sinh là sự sống mới. Hãy cho một chú chó hay mèo được cứu cơ hội bắt đầu lại."
+    },
+    "ascension": {
+      "title": "Mừng Lễ Thăng Thiên!",
+      "body": "Hôm nay hãy ngước nhìn trời một chút, rồi giúp một con vật không thể tự đứng dậy."
+    },
+    "pentecost": {
+      "title": "Mừng Lễ Hiện Xuống!",
+      "body": "Lễ Hiện Xuống gắn kết mọi người. Cùng nhau, chúng ta cho các con vật một mái nhà an toàn."
+    },
+    "allsaints": {
+      "title": "Lễ Các Thánh",
+      "body": "Chúng ta nhớ những người đã xa, cả những người bạn bốn chân trung thành. Hãy tôn vinh tình yêu ấy và giúp một con vật còn đang chờ."
+    },
+    "halloween": {
+      "title": "Halloween vui vẻ!",
+      "body": "Ma không đáng sợ, cuộc sống trên đường phố mới đáng sợ. Bạn sẽ xua đi nỗi sợ của một con vật lang thang chứ?"
+    },
+    "sinterklaas": {
+      "title": "Mừng ngày Thánh Nicholas!",
+      "body": "Hãy đặt một chiếc giày cho con vật không có nhà. Bạn sẽ bỏ gì vào đó?"
+    },
+    "christmas": {
+      "title": "Giáng Sinh an lành!",
+      "body": "Không ai nên cô đơn vào Giáng Sinh, kể cả một chú chó hoang. Hãy trao hơi ấm, thức ăn và sự chăm sóc."
+    },
+    "makha": {
+      "title": "Mừng lễ Makha Bucha",
+      "body": "Ngày của việc thiện và lòng từ bi. Hãy chia sẻ lòng tốt với một con vật đang cần giúp đỡ."
+    },
+    "songkran": {
+      "title": "Chúc mừng Songkran!",
+      "body": "Tết Thái gột rửa những điều cũ. Hãy cho một con vật được cứu một khởi đầu mới."
+    },
+    "visakha": {
+      "title": "Mừng Đại lễ Phật Đản",
+      "body": "Từ bi với muôn loài là cốt lõi của lễ Phật Đản. Hãy để một con vật cảm nhận điều đó hôm nay."
+    },
+    "asalha": {
+      "title": "Mừng lễ Asalha Bucha",
+      "body": "Mọi con đường tốt đẹp đều bắt đầu từ một bước chân. Hãy bước hôm nay vì một con vật không thể đi."
+    },
+    "okphansa": {
+      "title": "Mừng lễ Ok Phansa",
+      "body": "Mùa an cư kết thúc, ánh sáng trở lại. Hãy mang ánh sáng đến cho cả cuộc đời một con vật."
+    },
+    "loykrathong": {
+      "title": "Chúc mừng Loy Krathong!",
+      "body": "Hãy thả trôi muộn phiền và ước một điều. Hôm nay, hãy biến ước mơ của một con vật được cứu thành sự thật."
+    },
+    "islamicnewyear": {
+      "title": "Chúc mừng năm mới Hồi giáo",
+      "body": "Năm mới bắt đầu bằng một việc thiện. Hãy nhân từ với một con vật đang cần bạn."
+    },
+    "mawlid": {
+      "title": "Mừng lễ Mawlid",
+      "body": "Lòng nhân từ dành cho mọi sinh linh. Hôm nay hãy chia sẻ với một con vật đang cần giúp đỡ."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Ngày lễ của lòng biết ơn và sẻ chia. Hãy chia sẻ niềm vui với một con vật không có gì."
+    }
+  }
+}

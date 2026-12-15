@@ -1,0 +1,79 @@
+{
+  "cta": "Darovat nyní",
+  "close": "Zavřít",
+  "challenge": "Pomůžete dnes něco změnit?",
+  "holidays": {
+    "newyear": {
+      "title": "Šťastný nový rok!",
+      "body": "Nový rok, nové šance. Pro naše zachráněné psy a kočky začíná ta šance u vás."
+    },
+    "epiphany": {
+      "title": "Krásný svátek Tří králů!",
+      "body": "Tři králové přinesli dary. Přinesete dnes jeden zvířeti, které nemá nic?"
+    },
+    "easter": {
+      "title": "Veselé Velikonoce!",
+      "body": "Velikonoce jsou nový život. Dejte zachráněnému psovi nebo kočce šanci začít znovu."
+    },
+    "ascension": {
+      "title": "Krásný svátek Nanebevstoupení!",
+      "body": "Podívejte se dnes na chvíli vzhůru a pak pomozte zvířeti, které samo nevstane."
+    },
+    "pentecost": {
+      "title": "Krásné Letnice!",
+      "body": "Letnice spojují lidi. Společně dáváme našim zvířatům bezpečný domov."
+    },
+    "allsaints": {
+      "title": "Svátek Všech svatých",
+      "body": "Vzpomínáme na ty, kdo nám chybí, i na věrné čtyřnohé přátele. Uctěte jejich lásku a pomozte těm, kdo stále čekají."
+    },
+    "halloween": {
+      "title": "Veselý Halloween!",
+      "body": "Duchové strašidelní nejsou. Život na ulici ano. Zaženete strach opuštěného zvířete?"
+    },
+    "sinterklaas": {
+      "title": "Veselého Mikuláše!",
+      "body": "Připravte punčochu pro zvíře bez domova. Co do ní dáte?"
+    },
+    "christmas": {
+      "title": "Veselé Vánoce!",
+      "body": "O Vánocích by nikdo neměl být sám, ani pes z ulice. Darujte teplo, jídlo a péči."
+    },
+    "makha": {
+      "title": "Požehnaný svátek Makha Bucha",
+      "body": "Den dobrých skutků a soucitu. Podělte se o laskavost se zvířetem v nouzi."
+    },
+    "songkran": {
+      "title": "Šťastný Songkran!",
+      "body": "Thajský Nový rok smývá vše staré. Dejte zachráněnému zvířeti nový začátek."
+    },
+    "visakha": {
+      "title": "Požehnaný Vesak",
+      "body": "Soucit se všemi živými bytostmi je podstatou Vesaku. Ať ho dnes pocítí i zvíře."
+    },
+    "asalha": {
+      "title": "Požehnaný svátek Asalha Bucha",
+      "body": "Každá dobrá cesta začíná jedním krokem. Udělejte ho dnes pro zvíře, které nemůže chodit."
+    },
+    "okphansa": {
+      "title": "Požehnaný svátek Ok Phansa",
+      "body": "Období dešťů končí a vrací se světlo. Přineste ho i do života zvířete."
+    },
+    "loykrathong": {
+      "title": "Šťastný Loy Krathong!",
+      "body": "Nechte starosti odplout a něco si přejte. Splňte dnes přání zachráněnému zvířeti."
+    },
+    "islamicnewyear": {
+      "title": "Šťastný islámský nový rok",
+      "body": "Nový rok začíná dobrým skutkem. Buďte milosrdní ke zvířeti, které vás potřebuje."
+    },
+    "mawlid": {
+      "title": "Požehnaný Mawlid",
+      "body": "Milosrdenství patří každé živé bytosti. Podělte se o něj dnes se zvířetem v nouzi."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Svátek vděčnosti a sdílení. Podělte se o radost se zvířetem, které nemá nic."
+    }
+  }
+}

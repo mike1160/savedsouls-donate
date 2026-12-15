@@ -1,0 +1,79 @@
+{
+  "cta": "Donate now",
+  "close": "Close",
+  "challenge": "Will you make the difference today?",
+  "holidays": {
+    "newyear": {
+      "title": "Happy New Year!",
+      "body": "New year, new chances. For our rescued dogs and cats, that chance starts with you."
+    },
+    "epiphany": {
+      "title": "Happy Three Kings' Day!",
+      "body": "Three kings brought gifts. Will you bring one today to an animal that has nothing?"
+    },
+    "easter": {
+      "title": "Happy Easter!",
+      "body": "Easter means new life. Give a rescued dog or cat the chance to start again."
+    },
+    "ascension": {
+      "title": "Happy Ascension Day!",
+      "body": "Look up for a moment today, then help an animal that can't get back up alone."
+    },
+    "pentecost": {
+      "title": "Happy Pentecost!",
+      "body": "Pentecost brings people together. Together we give our animals a safe home."
+    },
+    "allsaints": {
+      "title": "All Saints' Day",
+      "body": "We remember those we miss, our loyal companions too. Honour their love and help an animal still waiting."
+    },
+    "halloween": {
+      "title": "Happy Halloween!",
+      "body": "Ghosts aren't scary. Life on the streets is. Will you chase away a stray's fear?"
+    },
+    "sinterklaas": {
+      "title": "Happy St Nicholas Day!",
+      "body": "Put out a shoe for an animal without a home. What will you put in it?"
+    },
+    "christmas": {
+      "title": "Merry Christmas!",
+      "body": "No one should be alone at Christmas, not even a street dog. Give warmth, food and care."
+    },
+    "makha": {
+      "title": "Blessed Makha Bucha",
+      "body": "A day of good deeds and compassion. Share your kindness with an animal in need."
+    },
+    "songkran": {
+      "title": "Happy Songkran!",
+      "body": "Thai New Year washes the old away. Give a rescued animal a fresh start."
+    },
+    "visakha": {
+      "title": "Blessed Vesak",
+      "body": "Compassion for all living beings is the heart of Vesak. Let an animal feel it today."
+    },
+    "asalha": {
+      "title": "Blessed Asalha Bucha",
+      "body": "Every good path begins with one step. Take it today for an animal that cannot walk."
+    },
+    "okphansa": {
+      "title": "Blessed Ok Phansa",
+      "body": "The rains retreat ends and the light returns. Bring light into an animal's life too."
+    },
+    "loykrathong": {
+      "title": "Happy Loy Krathong!",
+      "body": "Let your worries float away and make a wish. Make a rescued animal's wish come true today."
+    },
+    "islamicnewyear": {
+      "title": "Happy Islamic New Year",
+      "body": "A new year begins with a good deed. Show mercy to an animal that needs you."
+    },
+    "mawlid": {
+      "title": "Blessed Mawlid",
+      "body": "Mercy is for every living being. Share it today with an animal in need."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "A celebration of gratitude and sharing. Share your joy with an animal that has nothing."
+    }
+  }
+}

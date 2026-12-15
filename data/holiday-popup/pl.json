@@ -1,0 +1,79 @@
+{
+  "cta": "Wpłać teraz",
+  "close": "Zamknij",
+  "challenge": "Czy dziś zrobisz różnicę?",
+  "holidays": {
+    "newyear": {
+      "title": "Szczęśliwego Nowego Roku!",
+      "body": "Nowy rok, nowe szanse. Dla naszych uratowanych psów i kotów ta szansa zaczyna się od Ciebie."
+    },
+    "epiphany": {
+      "title": "Radosnego Święta Trzech Króli!",
+      "body": "Trzej Królowie przynieśli dary. Czy podarujesz dziś coś zwierzęciu, które nie ma nic?"
+    },
+    "easter": {
+      "title": "Wesołych Świąt Wielkanocnych!",
+      "body": "Wielkanoc to nowe życie. Daj uratowanemu psu lub kotu szansę, by zacząć od nowa."
+    },
+    "ascension": {
+      "title": "Radosnego Wniebowstąpienia!",
+      "body": "Spójrz dziś na chwilę w niebo, a potem pomóż zwierzęciu, które samo się nie podniesie."
+    },
+    "pentecost": {
+      "title": "Radosnych Zielonych Świąt!",
+      "body": "Zielone Świątki zbliżają ludzi. Razem dajemy naszym zwierzętom bezpieczny dom."
+    },
+    "allsaints": {
+      "title": "Wszystkich Świętych",
+      "body": "Wspominamy tych, za którymi tęsknimy, także wiernych czworonogów. Uczcij ich miłość i pomóż tym, które wciąż czekają."
+    },
+    "halloween": {
+      "title": "Wesołego Halloween!",
+      "body": "Duchy nie są straszne. Straszne jest życie na ulicy. Przegonisz strach bezdomnego zwierzaka?"
+    },
+    "sinterklaas": {
+      "title": "Wesołych Mikołajek!",
+      "body": "Wystaw bucik dla zwierzęcia bez domu. Co do niego włożysz?"
+    },
+    "christmas": {
+      "title": "Wesołych Świąt!",
+      "body": "Nikt nie powinien być sam w Boże Narodzenie, nawet bezdomny pies. Podaruj ciepło, jedzenie i opiekę."
+    },
+    "makha": {
+      "title": "Błogosławionego Makha Bucha",
+      "body": "Dzień dobrych uczynków i współczucia. Podziel się dobrocią ze zwierzęciem w potrzebie."
+    },
+    "songkran": {
+      "title": "Szczęśliwego Songkran!",
+      "body": "Tajski Nowy Rok zmywa to, co stare. Daj uratowanemu zwierzęciu nowy początek."
+    },
+    "visakha": {
+      "title": "Błogosławionego Vesak",
+      "body": "Współczucie dla wszystkich istot to istota Vesak. Niech dziś poczuje je zwierzę."
+    },
+    "asalha": {
+      "title": "Błogosławionego Asalha Bucha",
+      "body": "Każda dobra droga zaczyna się od jednego kroku. Zrób go dziś dla zwierzęcia, które nie może chodzić."
+    },
+    "okphansa": {
+      "title": "Błogosławionego Ok Phansa",
+      "body": "Pora deszczowa się kończy i wraca światło. Wnieś je także w życie zwierzęcia."
+    },
+    "loykrathong": {
+      "title": "Radosnego Loy Krathong!",
+      "body": "Puść troski z wodą i pomyśl życzenie. Spełnij dziś marzenie uratowanego zwierzęcia."
+    },
+    "islamicnewyear": {
+      "title": "Szczęśliwego Nowego Roku muzułmańskiego",
+      "body": "Nowy rok zaczyna się od dobrego uczynku. Okaż miłosierdzie zwierzęciu, które Cię potrzebuje."
+    },
+    "mawlid": {
+      "title": "Błogosławionego Mawlid",
+      "body": "Miłosierdzie należy się każdej żywej istocie. Podziel się nim dziś ze zwierzęciem w potrzebie."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Święto wdzięczności i dzielenia się. Podziel się radością ze zwierzęciem, które nie ma nic."
+    }
+  }
+}

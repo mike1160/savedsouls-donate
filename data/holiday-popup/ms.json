@@ -1,0 +1,79 @@
+{
+  "cta": "Derma sekarang",
+  "close": "Tutup",
+  "challenge": "Sudikah anda membuat perubahan hari ini?",
+  "holidays": {
+    "newyear": {
+      "title": "Selamat Tahun Baharu!",
+      "body": "Tahun baharu, peluang baharu. Bagi haiwan yang kami selamatkan, peluang itu bermula dengan anda."
+    },
+    "epiphany": {
+      "title": "Selamat Hari Tiga Raja!",
+      "body": "Tiga raja membawa hadiah. Sudikah anda memberi satu hari ini kepada haiwan yang tiada apa-apa?"
+    },
+    "easter": {
+      "title": "Selamat Hari Paskah!",
+      "body": "Paskah ialah hidup baharu. Beri haiwan yang diselamatkan peluang untuk bermula semula."
+    },
+    "ascension": {
+      "title": "Selamat Hari Kenaikan!",
+      "body": "Pandanglah ke langit seketika, kemudian bantu haiwan yang tidak mampu bangkit sendiri."
+    },
+    "pentecost": {
+      "title": "Selamat Hari Pentakosta!",
+      "body": "Pentakosta menyatukan manusia. Bersama-sama, kita beri haiwan kami rumah yang selamat."
+    },
+    "allsaints": {
+      "title": "Hari Semua Orang Kudus",
+      "body": "Kita mengenang mereka yang dirindui, termasuk haiwan kesayangan yang setia. Hargai kasih mereka dan bantu haiwan yang masih menunggu."
+    },
+    "halloween": {
+      "title": "Selamat Halloween!",
+      "body": "Hantu tidak menakutkan, hidup di jalanan yang menakutkan. Sudikah anda menghalau ketakutan haiwan jalanan?"
+    },
+    "sinterklaas": {
+      "title": "Selamat Hari St. Nicholas!",
+      "body": "Letakkan sebelah kasut untuk haiwan tanpa rumah. Apa yang akan anda isi?"
+    },
+    "christmas": {
+      "title": "Selamat Hari Krismas!",
+      "body": "Tiada siapa patut bersendirian pada hari Krismas, termasuk haiwan jalanan. Beri kehangatan, makanan dan penjagaan."
+    },
+    "makha": {
+      "title": "Selamat Hari Makha Bucha",
+      "body": "Hari untuk kebaikan dan belas kasihan. Kongsi kebaikan anda dengan haiwan yang memerlukan."
+    },
+    "songkran": {
+      "title": "Selamat Hari Songkran!",
+      "body": "Tahun Baharu Thai membasuh yang lama. Beri haiwan yang diselamatkan permulaan baharu."
+    },
+    "visakha": {
+      "title": "Selamat Hari Wesak",
+      "body": "Belas kasihan terhadap semua makhluk ialah inti Hari Wesak. Biar seekor haiwan merasainya hari ini."
+    },
+    "asalha": {
+      "title": "Selamat Hari Asalha Bucha",
+      "body": "Setiap jalan yang baik bermula dengan satu langkah. Ambillah hari ini demi haiwan yang tidak dapat berjalan."
+    },
+    "okphansa": {
+      "title": "Selamat Hari Ok Phansa",
+      "body": "Musim hujan berakhir dan cahaya kembali. Bawalah cahaya ke dalam hidup seekor haiwan juga."
+    },
+    "loykrathong": {
+      "title": "Selamat Loy Krathong!",
+      "body": "Biarkan kerisauan hanyut pergi dan buatlah hajat. Tunaikan hajat seekor haiwan yang diselamatkan hari ini."
+    },
+    "islamicnewyear": {
+      "title": "Salam Maal Hijrah",
+      "body": "Tahun baharu bermula dengan amalan baik. Kasihanilah haiwan yang memerlukan anda."
+    },
+    "mawlid": {
+      "title": "Salam Maulidur Rasul",
+      "body": "Rahmat adalah untuk setiap makhluk. Kongsikannya hari ini dengan haiwan yang memerlukan."
+    },
+    "eidfitr": {
+      "title": "Selamat Hari Raya Aidilfitri!",
+      "body": "Hari kesyukuran dan perkongsian. Kongsi kegembiraan anda dengan haiwan yang tiada apa-apa."
+    }
+  }
+}

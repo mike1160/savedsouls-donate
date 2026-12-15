@@ -1,0 +1,79 @@
+{
+  "cta": "Dona ora",
+  "close": "Chiudi",
+  "challenge": "Vuoi fare la differenza oggi?",
+  "holidays": {
+    "newyear": {
+      "title": "Felice anno nuovo!",
+      "body": "Anno nuovo, nuove possibilità. Per i nostri cani e gatti salvati, tutto comincia da te."
+    },
+    "epiphany": {
+      "title": "Buona Epifania!",
+      "body": "Tre re portarono doni. Ne porterai uno oggi a un animale che non ha nulla?"
+    },
+    "easter": {
+      "title": "Buona Pasqua!",
+      "body": "Pasqua è vita nuova. Dai a un cane o a un gatto salvato la possibilità di ricominciare."
+    },
+    "ascension": {
+      "title": "Buona Ascensione!",
+      "body": "Alza gli occhi per un momento, poi aiuta un animale che non può rialzarsi da solo."
+    },
+    "pentecost": {
+      "title": "Buona Pentecoste!",
+      "body": "La Pentecoste unisce le persone. Insieme diamo ai nostri animali una casa sicura."
+    },
+    "allsaints": {
+      "title": "Ognissanti",
+      "body": "Ricordiamo chi ci manca, anche i nostri fedeli compagni. Onora il loro amore e aiuta un animale che aspetta ancora."
+    },
+    "halloween": {
+      "title": "Buon Halloween!",
+      "body": "I fantasmi non fanno paura, la vita in strada sì. Scaccerai la paura di un randagio?"
+    },
+    "sinterklaas": {
+      "title": "Buon San Nicola!",
+      "body": "Metti fuori una scarpa per un animale senza casa. Che cosa ci metterai dentro?"
+    },
+    "christmas": {
+      "title": "Buon Natale!",
+      "body": "Nessuno dovrebbe essere solo a Natale, nemmeno un cane di strada. Dona calore, cibo e cure."
+    },
+    "makha": {
+      "title": "Sereno Makha Bucha",
+      "body": "Un giorno di buone azioni e compassione. Condividi la tua gentilezza con un animale in difficoltà."
+    },
+    "songkran": {
+      "title": "Buon Songkran!",
+      "body": "Il Capodanno thailandese lava via il passato. Dai a un animale salvato un nuovo inizio."
+    },
+    "visakha": {
+      "title": "Sereno Vesak",
+      "body": "La compassione per tutti gli esseri viventi è il cuore del Vesak. Falla sentire oggi a un animale."
+    },
+    "asalha": {
+      "title": "Sereno Asalha Bucha",
+      "body": "Ogni buon cammino inizia con un passo. Fallo oggi per un animale che non può camminare."
+    },
+    "okphansa": {
+      "title": "Sereno Ok Phansa",
+      "body": "Il ritiro delle piogge finisce e torna la luce. Portala anche nella vita di un animale."
+    },
+    "loykrathong": {
+      "title": "Buon Loy Krathong!",
+      "body": "Lascia scivolare via i pensieri ed esprimi un desiderio. Realizza oggi quello di un animale salvato."
+    },
+    "islamicnewyear": {
+      "title": "Felice Capodanno islamico",
+      "body": "Un nuovo anno inizia con una buona azione. Sii misericordioso con un animale che ha bisogno di te."
+    },
+    "mawlid": {
+      "title": "Sereno Mawlid",
+      "body": "La misericordia è per ogni essere vivente. Condividila oggi con un animale in difficoltà."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Una festa di gratitudine e condivisione. Condividi la tua gioia con un animale che non ha nulla."
+    }
+  }
+}

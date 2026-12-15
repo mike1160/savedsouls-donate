@@ -1,0 +1,79 @@
+{
+  "cta": "Jetzt spenden",
+  "close": "Schliessen",
+  "challenge": "Machst du heute den Unterschied?",
+  "holidays": {
+    "newyear": {
+      "title": "Frohes neues Jahr!",
+      "body": "Neues Jahr, neue Chancen. Für unsere geretteten Hunde und Katzen beginnt sie mit dir."
+    },
+    "epiphany": {
+      "title": "Frohe Heilige Drei Könige!",
+      "body": "Drei Könige brachten Geschenke. Bringst du heute eines zu einem Tier, das nichts hat?"
+    },
+    "easter": {
+      "title": "Frohe Ostern!",
+      "body": "Ostern heisst neues Leben. Schenk einem geretteten Hund oder einer Katze einen Neuanfang."
+    },
+    "ascension": {
+      "title": "Schönen Feiertag zu Christi Himmelfahrt!",
+      "body": "Schau heute kurz nach oben und hilf dann einem Tier, das es allein nicht schafft."
+    },
+    "pentecost": {
+      "title": "Frohe Pfingsten!",
+      "body": "Pfingsten bringt Menschen zusammen. Gemeinsam geben wir unseren Tieren ein sicheres Zuhause."
+    },
+    "allsaints": {
+      "title": "Allerheiligen",
+      "body": "Wir denken an alle, die uns fehlen, auch an treue Vierbeiner. Ehre ihre Liebe und hilf einem Tier, das noch wartet."
+    },
+    "halloween": {
+      "title": "Happy Halloween!",
+      "body": "Nicht Gespenster sind gruselig, sondern das Leben auf der Strasse. Vertreibst du die Angst eines Streuners?"
+    },
+    "sinterklaas": {
+      "title": "Frohen Nikolaustag!",
+      "body": "Stell einen Stiefel für ein Tier ohne Zuhause raus. Was steckst du hinein?"
+    },
+    "christmas": {
+      "title": "Frohe Weihnachten!",
+      "body": "Niemand sollte an Weihnachten allein sein, auch kein Strassenhund. Schenk Wärme, Futter und Fürsorge."
+    },
+    "makha": {
+      "title": "Gesegnetes Makha Bucha",
+      "body": "Ein Tag der guten Taten und des Mitgefühls. Teile deine Güte mit einem Tier in Not."
+    },
+    "songkran": {
+      "title": "Frohes Songkran!",
+      "body": "Das thailändische Neujahr wäscht das Alte fort. Schenk einem geretteten Tier einen frischen Start."
+    },
+    "visakha": {
+      "title": "Gesegnetes Vesakh",
+      "body": "Mitgefühl mit allen Lebewesen ist der Kern von Vesakh. Lass es heute ein Tier spüren."
+    },
+    "asalha": {
+      "title": "Gesegnetes Asalha Bucha",
+      "body": "Jeder gute Weg beginnt mit einem Schritt. Geh ihn heute für ein Tier, das nicht laufen kann."
+    },
+    "okphansa": {
+      "title": "Gesegnetes Ok Phansa",
+      "body": "Die Regenzeit geht zu Ende, das Licht kehrt zurück. Bring auch Licht in das Leben eines Tieres."
+    },
+    "loykrathong": {
+      "title": "Frohes Loy Krathong!",
+      "body": "Lass deine Sorgen davontreiben und wünsch dir etwas. Erfülle heute den Wunsch eines geretteten Tieres."
+    },
+    "islamicnewyear": {
+      "title": "Frohes islamisches Neujahr",
+      "body": "Ein neues Jahr beginnt mit einer guten Tat. Sei barmherzig zu einem Tier, das dich braucht."
+    },
+    "mawlid": {
+      "title": "Gesegnetes Mawlid",
+      "body": "Barmherzigkeit gilt jedem Lebewesen. Teile sie heute mit einem Tier in Not."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Ein Fest der Dankbarkeit und des Teilens. Teile dein Glück mit einem Tier, das nichts hat."
+    }
+  }
+}

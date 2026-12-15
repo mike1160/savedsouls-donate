@@ -1,0 +1,79 @@
+{
+  "cta": "Faire un don",
+  "close": "Fermer",
+  "challenge": "Et si vous faisiez la différence aujourd'hui ?",
+  "holidays": {
+    "newyear": {
+      "title": "Bonne année !",
+      "body": "Nouvelle année, nouvelles chances. Pour nos chiens et chats sauvés, tout commence avec vous."
+    },
+    "epiphany": {
+      "title": "Joyeuse Épiphanie !",
+      "body": "Trois rois ont apporté des cadeaux. En offrirez-vous un aujourd'hui à un animal qui n'a rien ?"
+    },
+    "easter": {
+      "title": "Joyeuses Pâques !",
+      "body": "Pâques, c'est la vie nouvelle. Offrez à un chien ou un chat sauvé la chance de recommencer."
+    },
+    "ascension": {
+      "title": "Belle fête de l'Ascension !",
+      "body": "Levez les yeux un instant, puis aidez un animal qui ne peut pas se relever seul."
+    },
+    "pentecost": {
+      "title": "Joyeuse Pentecôte !",
+      "body": "La Pentecôte rassemble. Ensemble, offrons à nos animaux un foyer sûr."
+    },
+    "allsaints": {
+      "title": "Toussaint",
+      "body": "Nous pensons à ceux qui nous manquent, y compris nos fidèles compagnons. Honorez leur amour en aidant un animal qui attend encore."
+    },
+    "halloween": {
+      "title": "Joyeux Halloween !",
+      "body": "Les fantômes ne font pas peur ; la vie dans la rue, si. Chasserez-vous la peur d'un animal errant ?"
+    },
+    "sinterklaas": {
+      "title": "Joyeuse Saint-Nicolas !",
+      "body": "Déposez un soulier pour un animal sans foyer. Qu'y glisserez-vous ?"
+    },
+    "christmas": {
+      "title": "Joyeux Noël !",
+      "body": "Personne ne devrait être seul à Noël, pas même un chien des rues. Offrez chaleur, nourriture et soins."
+    },
+    "makha": {
+      "title": "Beau Makha Bucha",
+      "body": "Un jour de bonnes actions et de compassion. Partagez votre bonté avec un animal en détresse."
+    },
+    "songkran": {
+      "title": "Joyeux Songkran !",
+      "body": "Le Nouvel An thaï emporte le passé avec l'eau. Offrez un nouveau départ à un animal sauvé."
+    },
+    "visakha": {
+      "title": "Beau Vesak",
+      "body": "La compassion pour tous les êtres vivants est au cœur du Vesak. Faites-la ressentir à un animal aujourd'hui."
+    },
+    "asalha": {
+      "title": "Beau Asalha Bucha",
+      "body": "Tout bon chemin commence par un pas. Faites-le aujourd'hui pour un animal qui ne peut pas marcher."
+    },
+    "okphansa": {
+      "title": "Beau Ok Phansa",
+      "body": "La retraite des pluies s'achève et la lumière revient. Apportez-en aussi dans la vie d'un animal."
+    },
+    "loykrathong": {
+      "title": "Joyeux Loy Krathong !",
+      "body": "Laissez vos soucis partir au fil de l'eau et faites un vœu. Exaucez aujourd'hui celui d'un animal sauvé."
+    },
+    "islamicnewyear": {
+      "title": "Bonne année musulmane",
+      "body": "Une nouvelle année commence par une bonne action. Soyez miséricordieux envers un animal qui a besoin de vous."
+    },
+    "mawlid": {
+      "title": "Beau Mawlid",
+      "body": "La miséricorde vaut pour tout être vivant. Partagez-la aujourd'hui avec un animal en détresse."
+    },
+    "eidfitr": {
+      "title": "Aïd Moubarak !",
+      "body": "Une fête de gratitude et de partage. Partagez votre joie avec un animal qui n'a rien."
+    }
+  }
+}

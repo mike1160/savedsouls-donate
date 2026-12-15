@@ -1,0 +1,79 @@
+{
+  "cta": "Skänk nu",
+  "close": "Stäng",
+  "challenge": "Vill du göra skillnad i dag?",
+  "holidays": {
+    "newyear": {
+      "title": "Gott nytt år!",
+      "body": "Nytt år, nya chanser. För våra räddade hundar och katter börjar den chansen med dig."
+    },
+    "epiphany": {
+      "title": "Glad trettondag!",
+      "body": "Tre kungar kom med gåvor. Ger du en i dag till ett djur som inget har?"
+    },
+    "easter": {
+      "title": "Glad påsk!",
+      "body": "Påsken är nytt liv. Ge en räddad hund eller katt chansen att börja om."
+    },
+    "ascension": {
+      "title": "Glad Kristi himmelsfärdsdag!",
+      "body": "Titta upp en stund i dag och hjälp sedan ett djur som inte kan resa sig själv."
+    },
+    "pentecost": {
+      "title": "Glad pingst!",
+      "body": "Pingsten för människor samman. Tillsammans ger vi våra djur ett tryggt hem."
+    },
+    "allsaints": {
+      "title": "Alla helgons dag",
+      "body": "Vi minns dem vi saknar, också våra trogna fyrbenta vänner. Hedra deras kärlek och hjälp ett djur som ännu väntar."
+    },
+    "halloween": {
+      "title": "Glad halloween!",
+      "body": "Spöken är inte läskiga. Livet på gatan är det. Vill du jaga bort ett hemlöst djurs rädsla?"
+    },
+    "sinterklaas": {
+      "title": "Glad Nikolausdag!",
+      "body": "Ställ fram en sko för ett djur utan hem. Vad lägger du i den?"
+    },
+    "christmas": {
+      "title": "God jul!",
+      "body": "Ingen ska vara ensam i jul, inte ens en gatuhund. Ge värme, mat och omsorg."
+    },
+    "makha": {
+      "title": "Välsignad Makha Bucha",
+      "body": "En dag för goda gärningar och medkänsla. Dela din vänlighet med ett djur i nöd."
+    },
+    "songkran": {
+      "title": "Glad Songkran!",
+      "body": "Det thailändska nyåret sköljer bort det gamla. Ge ett räddat djur en ny start."
+    },
+    "visakha": {
+      "title": "Välsignad Vesak",
+      "body": "Medkänsla med allt levande är kärnan i Vesak. Låt ett djur få känna den i dag."
+    },
+    "asalha": {
+      "title": "Välsignad Asalha Bucha",
+      "body": "Varje god väg börjar med ett steg. Ta det i dag för ett djur som inte kan gå."
+    },
+    "okphansa": {
+      "title": "Välsignad Ok Phansa",
+      "body": "Regntiden går mot sitt slut och ljuset återvänder. Bring ljus även till ett djurs liv."
+    },
+    "loykrathong": {
+      "title": "Glad Loy Krathong!",
+      "body": "Låt bekymren flyta bort och önska dig något. Uppfyll ett räddat djurs önskan i dag."
+    },
+    "islamicnewyear": {
+      "title": "Gott islamiskt nytt år",
+      "body": "Ett nytt år börjar med en god gärning. Visa barmhärtighet mot ett djur som behöver dig."
+    },
+    "mawlid": {
+      "title": "Välsignad Mawlid",
+      "body": "Barmhärtighet gäller allt levande. Dela den i dag med ett djur i nöd."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "En högtid av tacksamhet och givmildhet. Dela din glädje med ett djur som inget har."
+    }
+  }
+}

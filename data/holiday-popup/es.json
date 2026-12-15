@@ -1,0 +1,79 @@
+{
+  "cta": "Dona ahora",
+  "close": "Cerrar",
+  "challenge": "¿Marcarás hoy la diferencia?",
+  "holidays": {
+    "newyear": {
+      "title": "¡Feliz Año Nuevo!",
+      "body": "Año nuevo, nuevas oportunidades. Para nuestros perros y gatos rescatados, empieza contigo."
+    },
+    "epiphany": {
+      "title": "¡Feliz Día de Reyes!",
+      "body": "Tres reyes llevaron regalos. ¿Llevarás hoy uno a un animal que no tiene nada?"
+    },
+    "easter": {
+      "title": "¡Felices Pascuas!",
+      "body": "La Pascua es vida nueva. Dale a un perro o gato rescatado la oportunidad de volver a empezar."
+    },
+    "ascension": {
+      "title": "¡Feliz Día de la Ascensión!",
+      "body": "Mira hoy un momento al cielo y ayuda a un animal que no puede levantarse solo."
+    },
+    "pentecost": {
+      "title": "¡Feliz Pentecostés!",
+      "body": "Pentecostés une a las personas. Juntos damos a nuestros animales un hogar seguro."
+    },
+    "allsaints": {
+      "title": "Día de Todos los Santos",
+      "body": "Recordamos a quienes extrañamos, también a nuestros fieles compañeros. Honra su amor y ayuda a un animal que aún espera."
+    },
+    "halloween": {
+      "title": "¡Feliz Halloween!",
+      "body": "Los fantasmas no dan miedo; vivir en la calle, sí. ¿Ahuyentarás el miedo de un animal sin hogar?"
+    },
+    "sinterklaas": {
+      "title": "¡Feliz San Nicolás!",
+      "body": "Deja un zapato para un animal sin hogar. ¿Qué pondrás dentro?"
+    },
+    "christmas": {
+      "title": "¡Feliz Navidad!",
+      "body": "Nadie debería estar solo en Navidad, tampoco un perro callejero. Regala calor, comida y cuidados."
+    },
+    "makha": {
+      "title": "Bendecido Makha Bucha",
+      "body": "Un día de buenas acciones y compasión. Comparte tu bondad con un animal necesitado."
+    },
+    "songkran": {
+      "title": "¡Feliz Songkran!",
+      "body": "El Año Nuevo tailandés se lleva lo viejo con el agua. Dale a un animal rescatado un nuevo comienzo."
+    },
+    "visakha": {
+      "title": "Bendecido Vesak",
+      "body": "La compasión por todos los seres vivos es la esencia del Vesak. Haz que un animal la sienta hoy."
+    },
+    "asalha": {
+      "title": "Bendecido Asalha Bucha",
+      "body": "Todo buen camino empieza con un paso. Dalo hoy por un animal que no puede caminar."
+    },
+    "okphansa": {
+      "title": "Bendecido Ok Phansa",
+      "body": "Termina el retiro de las lluvias y vuelve la luz. Lleva luz también a la vida de un animal."
+    },
+    "loykrathong": {
+      "title": "¡Feliz Loy Krathong!",
+      "body": "Deja que tus penas se vayan flotando y pide un deseo. Cumple hoy el de un animal rescatado."
+    },
+    "islamicnewyear": {
+      "title": "Feliz Año Nuevo islámico",
+      "body": "Un nuevo año empieza con una buena acción. Ten misericordia de un animal que te necesita."
+    },
+    "mawlid": {
+      "title": "Bendecido Mawlid",
+      "body": "La misericordia es para todo ser vivo. Compártela hoy con un animal necesitado."
+    },
+    "eidfitr": {
+      "title": "¡Eid Mubarak!",
+      "body": "Una fiesta de gratitud y generosidad. Comparte tu alegría con un animal que no tiene nada."
+    }
+  }
+}

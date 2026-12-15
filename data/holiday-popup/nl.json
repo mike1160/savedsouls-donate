@@ -1,0 +1,79 @@
+{
+  "cta": "Doneer nu",
+  "close": "Sluiten",
+  "challenge": "Durf jij vandaag het verschil te maken?",
+  "holidays": {
+    "newyear": {
+      "title": "Gelukkig nieuwjaar!",
+      "body": "Nieuw jaar, nieuwe kansen. Voor onze geredde honden en katten begint die kans bij jou."
+    },
+    "epiphany": {
+      "title": "Fijne Driekoningen!",
+      "body": "Drie koningen brachten geschenken. Breng jij er vandaag één naar een dier dat niets heeft?"
+    },
+    "easter": {
+      "title": "Vrolijk Pasen!",
+      "body": "Pasen is nieuw leven. Geef een geredde hond of kat de kans om opnieuw te beginnen."
+    },
+    "ascension": {
+      "title": "Fijne Hemelvaartsdag!",
+      "body": "Kijk vandaag even omhoog, en help dan een dier dat er alleen niet bovenop komt."
+    },
+    "pentecost": {
+      "title": "Fijne Pinksteren!",
+      "body": "Pinksteren brengt mensen samen. Samen geven we onze dieren een veilig thuis."
+    },
+    "allsaints": {
+      "title": "Allerheiligen",
+      "body": "We denken aan wie we missen, ook aan onze trouwe viervoeters. Eer hun liefde en help een dier dat nog wacht."
+    },
+    "halloween": {
+      "title": "Happy Halloween!",
+      "body": "Niet de spoken zijn eng, maar een leven op straat. Verjaag jij de angst van een zwerfdier?"
+    },
+    "sinterklaas": {
+      "title": "Fijne Sinterklaas!",
+      "body": "Zet een schoen voor een dier zonder thuis. Wat stop jij erin?"
+    },
+    "christmas": {
+      "title": "Vrolijk kerstfeest!",
+      "body": "Niemand hoort met Kerst alleen te zijn, ook een straathond niet. Geef warmte, eten en zorg."
+    },
+    "makha": {
+      "title": "Gezegende Makha Bucha",
+      "body": "Een dag van goeddoen en mededogen. Deel jouw vriendelijkheid met een dier in nood."
+    },
+    "songkran": {
+      "title": "Gelukkig Songkran!",
+      "body": "Het Thaise nieuwjaar spoelt het oude weg. Geef een gered dier een frisse start."
+    },
+    "visakha": {
+      "title": "Gezegend Vesak",
+      "body": "Mededogen met al wat leeft: dat is de kern van Vesak. Laat een dier het vandaag voelen."
+    },
+    "asalha": {
+      "title": "Gezegende Asalha Bucha",
+      "body": "Elke goede weg begint met één stap. Zet hem vandaag voor een dier dat zelf niet kan lopen."
+    },
+    "okphansa": {
+      "title": "Gezegende Ok Phansa",
+      "body": "De regentijd loopt ten einde en het licht keert terug. Breng ook licht in het leven van een dier."
+    },
+    "loykrathong": {
+      "title": "Fijne Loy Krathong!",
+      "body": "Laat je zorgen wegdrijven en doe een wens. Maak die van een gered dier vandaag waar."
+    },
+    "islamicnewyear": {
+      "title": "Gelukkig islamitisch nieuwjaar",
+      "body": "Een nieuw jaar begint met een goede daad. Wees barmhartig voor een dier dat je nodig heeft."
+    },
+    "mawlid": {
+      "title": "Gezegende Mawlid",
+      "body": "Barmhartigheid geldt voor elk levend wezen. Deel haar vandaag met een dier in nood."
+    },
+    "eidfitr": {
+      "title": "Eid Mubarak!",
+      "body": "Een feest van dankbaarheid en delen. Deel jouw geluk met een dier dat niets heeft."
+    }
+  }
+}

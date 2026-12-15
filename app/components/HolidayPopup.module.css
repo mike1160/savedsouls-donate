@@ -1,0 +1,213 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 240;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgb(10 10 18 / 0.62);
+  backdrop-filter: blur(6px);
+  animation: fadeIn 0.35s ease-out;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  max-height: calc(100dvh - 32px);
+  overflow: hidden auto;
+  border-radius: 28px;
+  color: #fff;
+  background: linear-gradient(165deg, var(--from) 25%, var(--to) 100%);
+  box-shadow: 0 30px 80px rgb(0 0 0 / 0.5), inset 0 0 0 1px rgb(255 255 255 / 0.14);
+  animation: popIn 0.55s cubic-bezier(0.2, 1.1, 0.3, 1);
+  outline: none;
+}
+
+.photo {
+  position: relative;
+  height: clamp(170px, 34dvh, 260px);
+  /* Foto loopt zacht over in de feestkleur */
+  mask-image: linear-gradient(#000 62%, transparent);
+}
+
+.particles {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  /* Over de foto goed zichtbaar, achter de tekst rustig */
+  mask-image: linear-gradient(#000 40%, rgb(0 0 0 / 0.25) 55%);
+}
+
+.particles span {
+  position: absolute;
+  opacity: 0;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.fall {
+  top: -30px;
+  animation-name: fall;
+}
+
+.rise {
+  top: 100%;
+  animation-name: rise;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  color: #fff;
+  background: rgb(0 0 0 / 0.5);
+  backdrop-filter: blur(4px);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.close:hover {
+  background: rgb(0 0 0 / 0.75);
+}
+
+.content {
+  position: relative;
+  padding: 4px 28px 28px;
+  text-align: center;
+}
+
+.brand {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.title {
+  margin-top: 8px;
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-size: clamp(30px, 8vw, 42px);
+  font-weight: 700;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+/* Cormorant heeft geen Aziatische of Vietnamese letters: daar het lettertype van de pagina gebruiken */
+:global(html:is([lang="th"], [lang="vi"], [lang="ja"], [lang="ko"], [lang="zh"], [lang="zh-Hant"])) .title {
+  font-family: inherit;
+  font-size: clamp(24px, 6.5vw, 32px);
+  line-height: 1.35;
+}
+
+.body {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: rgb(255 255 255 / 0.92);
+  text-wrap: pretty;
+}
+
+.challenge {
+  margin-top: 14px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent);
+  text-wrap: balance;
+}
+
+.cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  min-height: 54px;
+  padding: 12px 24px;
+  overflow: hidden;
+  border-radius: 999px;
+  font-size: 17px;
+  font-weight: 700;
+  color: #22160a;
+  background: var(--accent);
+  box-shadow: 0 10px 28px rgb(0 0 0 / 0.32);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.cta::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 35%, rgb(255 255 255 / 0.65) 50%, transparent 65%);
+  transform: translateX(-100%);
+  animation: shine 3.6s ease-in-out infinite;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 34px rgb(0 0 0 / 0.42);
+}
+
+.cta:focus-visible,
+.close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(40px) scale(0.94); }
+}
+
+@keyframes shine {
+  0%, 55% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes fall {
+  0% { transform: translate(0, 0) rotate(0); opacity: 0; }
+  10%, 70% { opacity: 0.75; }
+  100% { transform: translate(24px, 640px) rotate(160deg); opacity: 0; }
+}
+
+@keyframes rise {
+  0% { transform: translate(0, 0); opacity: 0; }
+  10%, 70% { opacity: 0.75; }
+  100% { transform: translate(-18px, -640px); opacity: 0; }
+}
+
+@media (max-width: 480px) {
+  .overlay {
+    align-items: flex-end;
+    padding: 0 10px calc(10px + env(safe-area-inset-bottom));
+  }
+
+  .content {
+    padding: 2px 20px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .overlay,
+  .card,
+  .cta::after {
+    animation: none;
+  }
+
+  .particles {
+    display: none;
+  }
+}

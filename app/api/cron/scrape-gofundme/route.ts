@@ -1,7 +1,8 @@
 /**
  * Cron: scrapet GoFundMe campaign (raised, laatste donaties) en slaat op in campaign_stats.
  * Alleen toegankelijk met CRON_SECRET (Authorization: Bearer <CRON_SECRET>).
- * Schedule: 0 20 * * * (20:00 UTC = 03:00 Thai tijd)
+ * Schedule: 0 20 1 * * (1x per maand, de 1e om 20:00 UTC)
+ * Vindt hij geen geldig bedrag, dan blijft het laatst opgeslagen bedrag staan.
  */
 import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -50,6 +51,34 @@ function parseDonationsFromHtml(html: string): DonationEntry[] {
   return unique.slice(-5);
 }
 
+type GoFundMeFundraiser = {
+  slug?: string;
+  currentAmount?: { amount?: number };
+  goalAmount?: { amount?: number };
+};
+
+/** Leest opgehaald bedrag en doel (hele euro's) uit de __NEXT_DATA__ van GoFundMe. */
+function parseAmountsFromHtml(html: string): { raised: number; goal: number } | null {
+  const match = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+  if (!match) return null;
+  try {
+    const state: Record<string, unknown> =
+      JSON.parse(match[1])?.props?.pageProps?.__APOLLO_STATE__ ?? {};
+    const slug = GOFUNDME_URL.split("/").pop();
+    const fundraiser = Object.entries(state)
+      .filter(([key]) => key.startsWith("Fundraiser:"))
+      .map(([, value]) => value as GoFundMeFundraiser)
+      .find((f) => f.slug === slug);
+    const raised = Math.round(Number(fundraiser?.currentAmount?.amount));
+    const goal = Math.round(Number(fundraiser?.goalAmount?.amount));
+    if (!(raised > 0)) return null;
+    return { raised, goal: goal > 0 ? goal : GOAL_EUR };
+  } catch (e) {
+    console.error("[cron/scrape-gofundme] __NEXT_DATA__ parse error:", e);
+    return null;
+  }
+}
+
 export const maxDuration = 60;
 
 export async function GET(request: NextRequest) {
@@ -79,24 +108,16 @@ export async function GET(request: NextRequest) {
     );
   }
 
-  let raised: number = 0;
-  let goal: number = GOAL_EUR;
-  const nextDataMatch = html.match(
-    /<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/
-  );
-  if (nextDataMatch) {
-    try {
-      const nextData = JSON.parse(nextDataMatch[1]);
-      console.log("NEXT_DATA keys:", JSON.stringify(Object.keys(nextData), null, 2));
-      const str = JSON.stringify(nextData);
-      const raisedMatch = str.match(/"amountRaisedUnattributedNumber":(\d+)/);
-      const goalMatch = str.match(/"goal_amount":(\d+)/);
-      if (raisedMatch) raised = parseInt(raisedMatch[1], 10);
-      if (goalMatch) goal = Math.round(parseInt(goalMatch[1], 10) / 100);
-    } catch (e) {
-      console.error("[cron/scrape-gofundme] __NEXT_DATA__ parse error:", e);
-    }
+  const amounts = parseAmountsFromHtml(html);
+  if (!amounts) {
+    // Nooit 0 wegschrijven: het vorige bedrag blijft zichtbaar op de site.
+    console.error("[cron/scrape-gofundme] geen bedrag gevonden; opgeslagen bedrag blijft staan");
+    return NextResponse.json(
+      { success: false, error: "Geen bedrag gevonden op de GoFundMe-pagina" },
+      { status: 502 }
+    );
   }
+  const { raised, goal } = amounts;
 
   const donations = parseDonationsFromHtml(html);
 
@@ -105,7 +126,10 @@ export async function GET(request: NextRequest) {
     id: CAMPAIGN_STATS_ID,
     raised_eur: raised,
     goal_eur: goal,
-    donations: donations as unknown as Record<string, unknown>[],
+    // Geen donaties gevonden? Dan de opgeslagen lijst niet leegmaken.
+    ...(donations.length > 0 && {
+      donations: donations as unknown as Record<string, unknown>[],
+    }),
     gofundme_url: GOFUNDME_URL,
     updated_at: new Date().toISOString(),
   };

@@ -29,12 +29,25 @@ const MSGS: [number, string][] = [
 const CONFETTI_COLORS = ["#7B1010","#A32D2D","#F09595","#85B7EB","#97C459","#EF9F27"];
 
 export default function DonationLoop({
-  raisedEur,
+  raisedEur: initialRaisedEur,
   goalEur,
 }: {
   raisedEur: number;
   goalEur: number;
 }) {
+  const [raisedEur, setRaisedEur] = useState(initialRaisedEur);
+
+  // De pagina zelf is statisch en kan een oud bedrag bevatten; haal het actuele op.
+  useEffect(() => {
+    fetch("/api/campaign-stats")
+      .then((r) => r.json())
+      .then((d) => {
+        const amount = Number(d.raised);
+        if (amount > 0) setRaisedEur(amount);
+      })
+      .catch(() => {});
+  }, []);
+
   const [animPct, setAnimPct] = useState(0);
   const [msg, setMsg] = useState(MSGS[0][1]);
   const [msgVisible, setMsgVisible] = useState(true);
@@ -191,7 +204,9 @@ export default function DonationLoop({
     }
   }
 
-  const raisedPct = ((raisedEur / goalEur) * 100).toFixed(1);
+  // Onbekend bedrag: toon een streepje, nooit "€0".
+  const raisedLabel = raisedEur > 0 ? raisedEur.toLocaleString("en-GB") : "–";
+  const raisedPct = raisedEur > 0 ? ((raisedEur / goalEur) * 100).toFixed(1) : "–";
 
   return (
     <section className="bg-white dark:bg-stone-900 py-12 px-6">
@@ -207,7 +222,7 @@ export default function DonationLoop({
         <div className="text-center mb-8">
           <p className="text-xs tracking-widest uppercase text-stone-400 mb-1">Actually raised</p>
           <p className="text-5xl font-medium tracking-tight" style={{ color: "#7B1010" }}>
-            €{raisedEur.toLocaleString("en-GB")}
+            €{raisedLabel}
           </p>
           <p className="text-sm text-stone-400 mt-1">of €{goalEur.toLocaleString("en-GB")} needed</p>
         </div>
